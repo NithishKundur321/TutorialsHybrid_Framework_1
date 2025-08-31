@@ -19,7 +19,7 @@ public class HomePage
         PageFactory.initElements(driver, this);
 	}
 	
-	@FindBy(xpath="//span[normalize-space()='My Account']")
+	@FindBy(xpath="//span[text()='My Account']")
 	private WebElement myAccountDropMenu;
 	
 	@FindBy(xpath="//a[normalize-space()='Login']")
